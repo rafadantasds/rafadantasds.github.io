@@ -265,6 +265,8 @@ def home():
   <div class="faixa" aria-label="Áreas: UX design, UI design, web design, design gráfico, branding e ilustração" role="img">
     <div class="faixa-trilho" aria-hidden="true">{trilho}</div>
     <div class="faixa-trilho" aria-hidden="true">{trilho}</div>
+    <div class="faixa-trilho" aria-hidden="true">{trilho}</div>
+    <div class="faixa-trilho" aria-hidden="true">{trilho}</div>
   </div>
 
   <section class="wrap" style="padding-block:88px 72px" aria-labelledby="destaques-titulo">
